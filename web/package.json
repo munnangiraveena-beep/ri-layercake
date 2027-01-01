@@ -37,6 +37,6 @@
     "eslint": "9.27.0",
     "eslint-config-next": "16.4.2",
     "serve": "14.2.6",
-    "typescript": "5.8.3"
+    "typescript": "7.1.2"
   }
 }
